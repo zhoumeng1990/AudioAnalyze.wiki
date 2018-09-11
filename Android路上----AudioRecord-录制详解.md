@@ -62,7 +62,7 @@ public AudioRecord(int audioSource, int sampleRateInHz, int channelConfig, int a
 
 # 3、实现流程
 ## 流程图
-![](https://img-blog.csdn.net/20180911110200770?watermark/2/text/aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3BhbmdwYW5nMTIzNjU0/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
+![](https://github.com/zhoumeng1990/AudioAnalyze/blob/master/%E6%B5%81%E7%A8%8B%E5%9B%BE.jpeg)
 
 ## 初始化AudioRecord对象
 ```
